@@ -47,5 +47,5 @@ node = "22"
 "conda:pkgconf" = "3.0.11"
 rclone = "1.76.1"
 rust = { version = "1.99.0", profile = "default" }
-sccache = "0.18.0"
+sccache = "0.21.0"
 uv = "0.13.16"

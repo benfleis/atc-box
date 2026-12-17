@@ -1131,24 +1131,27 @@ specifiers = ["1.99.0"]
 profile = "default"
 
 [[tools.sccache]]
-version = "0.18.0"
+version = "0.21.0"
 backend = "aqua:mozilla/sccache"
-specifiers = ["0.18.0"]
+specifiers = ["0.21.0"]
 
 [tools.sccache."platforms.linux-arm64"]
-checksum = "sha256:2b3284d5da3b46a47dc4229e75bb7b88ac4aa99c8d754fb7d2f84997e5a4354a"
-url = "https://github.com/mozilla/sccache/releases/download/v0.18.0/sccache-v0.18.0-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/563129830"
+checksum = "sha256:3665b29aa28a6bf40eb13cbc559a0597822d3cf6c868015de1dacd8372266918"
+checksum_source = "mise-versions"
+url = "https://github.com/mozilla/sccache/releases/download/v0.21.0/sccache-v0.21.0-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/834439618"
 
 [tools.sccache."platforms.linux-x64"]
-checksum = "sha256:45f1447fbe231e3037bde351ef70677dd212216c8d62ae7ca409fecc4d6acc89"
-url = "https://github.com/mozilla/sccache/releases/download/v0.18.0/sccache-v0.18.0-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/563130201"
+checksum = "sha256:178e37c0b0d48f8f95f72b6ea9e1f2c1327be93822dc98de36d25c851dc65c80"
+checksum_source = "mise-versions"
+url = "https://github.com/mozilla/sccache/releases/download/v0.21.0/sccache-v0.21.0-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/834440259"
 
 [tools.sccache."platforms.macos-arm64"]
-checksum = "sha256:308184519b646f5125289e8515b36f6ca65a13a041923994aebe702348674e8e"
-url = "https://github.com/mozilla/sccache/releases/download/v0.18.0/sccache-v0.18.0-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/563129740"
+checksum = "sha256:64d017986906adbec6cadbae46d3c43ede9ce9a330c5a79fc4f00aaa80abecb1"
+checksum_source = "mise-versions"
+url = "https://github.com/mozilla/sccache/releases/download/v0.21.0/sccache-v0.21.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/834439465"
 
 [[tools.tmux]]
 version = "3.8a"
