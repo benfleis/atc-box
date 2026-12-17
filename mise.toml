@@ -21,7 +21,7 @@ gh = "2.107.0"
 herdr = "0.9.5"
 jq = "1.8.2"
 pi = "1.10.0"
-ripgrep = "15.2.0"
+ripgrep = "16.0.0"
 "conda:tree-sitter-cli" = "0.27.3" # conda cuz it uses old glibc
 
 # box/user (from the per-user mise configs, 2026-11-09; one copy for bfleis and atc)
