@@ -119,12 +119,12 @@ the repo it builds. New submodules borrow at init:
 
 | Tool | Version |
 | --- | --- |
-| rust | 1.99.0 |
-| uv | 0.12.13 |
-| sccache | 0.17.0 |
-| ccache | 4.14.3 |
-| go | 1.27.1 |
-| clang / clang++ | 23.1.3 (conda-forge) |
+| rust | 1.100.1 |
+| uv | 0.13.16 |
+| sccache | 0.21.0 |
+| ccache | 4.14.4 |
+| go | 1.27.5 |
+| clang / clang++ | 23.1.7 (conda-forge) |
 | mold | 3.0.0 |
 
 ## Install and update
