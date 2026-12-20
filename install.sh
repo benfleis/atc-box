@@ -4,7 +4,7 @@
 # TOOLING_PREFIX=<dir> installs elsewhere, as any user (for testing).
 set -euo pipefail
 
-MISE_VERSION=v2026.9.5
+MISE_VERSION=v2026.12.10
 
 here=$(cd "$(dirname "$0")" && pwd)
 prefix=${TOOLING_PREFIX:-/opt/tooling}
